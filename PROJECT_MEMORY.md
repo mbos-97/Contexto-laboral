@@ -1,6 +1,6 @@
 # Memoria del proyecto — Contexto-Laboral
 
-**Última consolidación:** 2026-11-30
+**Última consolidación:** 2026-12-01
 
 ## 1. Cómo leer esta memoria
 
@@ -118,6 +118,7 @@ Esta síntesis contiene sólo conocimiento transversal y vigente; el detalle est
 
 - Integración WhatsApp de iTRAFFIC: proveedor Twilio; envíos desde Receptivo › Notificaciones (configs `LNOTIFICAWSP`, `WSPXDESTINO`, `TIPONOTIFICACIONTR`, `WSPXIDIOMA`, `WSPMODOPROD`), un mensaje por reserva al primer pasajero con celular que empiece con "+". Para el alta, Meta exige portfolio comercial verificado (Centro de seguridad; nombre legal + dirección/teléfono; sin verificar 250 destinatarios/día). Alta vigente: "Alta integracion WhatsApp - Caracol (marca Softur)". Ver [chats/2026-11-25-alta-integracion-whatsapp-caracol-requisitos-meta.md](chats/2026-11-25-alta-integracion-whatsapp-caracol-requisitos-meta.md). `[código]` `[datos]`
 - WhatsApp, nueva plantilla/notificación: fila nueva en `parame` `TWS1` (`retorno` = idioma/estado/`WS`, `descrip` = id de plantilla Twilio, `Paramexml` = cuerpo); variables JSON hardcodeadas por cliente (`LFORMATOWSTOLKE`/`MENDOZA`/`PARGVISION`) en `MessageWspCreateReserva`; disparadores: Notificaciones (fecha In), estado de reserva (`parame` `WSPS`), ficha operativa (`COMODINWSP`). El envío a Twilio lo hace un proceso externo al repo que lee `MessageWsp`. Ver [chats/2026-11-26-implementacion-nueva-notificacion-whatsapp-plantilla-twilio.md](chats/2026-11-26-implementacion-nueva-notificacion-whatsapp-plantilla-twilio.md). `[código]`
+- Aymara (receptivo): visita presencial de implementación del 15 al 17/12/2026 con Sofía (implementadora Softur), con Ventas, Operaciones y Administración. Plan en Entregables: "Plan de trabajo - Visita presencial - Aymara (marca Softur)" (portada + una página por día con agenda 9–17 h; día 1 maestros/vehículos/choferes/ficha, día 2 plannings/recursos/órdenes de servicio, día 3 recosteo directo/AUT/facturas/OP). Ver [chats/2026-12-01-plan-de-trabajo-visita-presencial-aymara.md](chats/2026-12-01-plan-de-trabajo-visita-presencial-aymara.md). `[decisión]`
 
 ## 4. Pendientes
 
@@ -160,11 +161,13 @@ Esta síntesis contiene sólo conocimiento transversal y vigente; el detalle est
 - [ ] Wanderlust: demora al agregar paquetes (~19 s). Causa probable en código: sesión ASP.NET completa en todos los servicios (pedidos serializados, esperas de 500 ms) + llamadas `async: false` en ReservaDialog.ts. Propuesto a desarrollo: sesión ReadOnly en `/Services/*` y quitar llamadas sincrónicas; re-medir con i2Server. Ver [chats/2026-11-18-wanderlust-demora-carga-paquetes-sesion-aspnet.md](chats/2026-11-18-wanderlust-demora-carga-paquetes-sesion-aspnet.md). `[código]`
 
 - [ ] Si, viajo: antes de enviar el comprobante del subdiario con desglose por reserva, definir con desarrollo el nombre del reporte (hoy "Factura menssual con detalle IMPUTACION", se pidió "subdiario de compra desglose reserva") y el filtro de fecha de reserva, que no se aplica. Ver [chats/2026-11-23-comprobante-entrega-subdiario-compras-desglose-reserva-si-viajo.md](chats/2026-11-23-comprobante-entrega-subdiario-compras-desglose-reserva-si-viajo.md).
+- [ ] Aymara: validar el plan de la visita con la usuaria/Sofía y probar "?nro de planning" en facturas de proveedor antes del 15/12. Ver [chats/2026-12-01-plan-de-trabajo-visita-presencial-aymara.md](chats/2026-12-01-plan-de-trabajo-visita-presencial-aymara.md).
 
 ## 5. Índice de memorias
 
 | Tema | Memoria |
 |---|---|
+| Plan de trabajo visita presencial Aymara (15–17/12, Sofía): agenda horaria de 3 días sobre el circuito sugerido para receptivos | [chats/2026-12-01-plan-de-trabajo-visita-presencial-aymara.md](chats/2026-12-01-plan-de-trabajo-visita-presencial-aymara.md) |
 | Comprobante de entrega Tolkeyen: ajustes en la encuesta del IT dinámico (9 puntos, 6 páginas, sin texto de aceptación; recordatorio RENC) | [chats/2026-11-30-comprobante-entrega-encuesta-it-dinamico-tolkeyen.md](chats/2026-11-30-comprobante-entrega-encuesta-it-dinamico-tolkeyen.md) |
 | Correo final a TSA: pasos completos para ver la NC de proveedor y las OP que la usaron en Saldos Proveedores | [chats/2026-11-30-saldo-nota-credito-proveedor-usada-en-op-tsa-parte-5.md](chats/2026-11-30-saldo-nota-credito-proveedor-usada-en-op-tsa-parte-5.md) |
 | Filtro de NC en Saldos Proveedores: usar Nro.Comp (no Nro_Comp) y fecha desde antes de la primera OP para ver las OP imputadas | [chats/2026-11-30-saldo-nota-credito-proveedor-usada-en-op-tsa-parte-4.md](chats/2026-11-30-saldo-nota-credito-proveedor-usada-en-op-tsa-parte-4.md) |
