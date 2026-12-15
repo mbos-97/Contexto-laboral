@@ -15,3 +15,10 @@ En el listado de Reservas, ¿qué moneda hay que elegir para que el informe mues
 - `Softur.Serene.Web/Modules/Z_Reportes/Reserva_List/Reserva_ListColumns.cs` y `Reserva_ListGrid.ts`
 - `Modules/Common/StoreProcedureKeys.cs` (ReservaList = `iLRESERVA_ListItraffic`)
 - `Softur.Serene.Model/Migrations/DefaultDB/ScriptsBD/Sp/iLRESERVA_ListItraffic.sql`
+
+## Corrección del usuario (misma fecha)
+- Según el usuario, en la práctica es **al revés**: para tener los totales en $ va **Pesos en "Moneda Filtro"**.
+- El código de la grilla dice otra cosa (`MonedaRva` filtra por la moneda de la reserva y `MonedaSaldo` convierte), así que la diferencia estaría en uno de estos dos lugares:
+  - las etiquetas, que salen de la tabla de traducciones (`DisplayNameFromTraduction`) y pueden estar invertidas en la base del cliente;
+  - el "Informe Reservas" impreso, que recibe `monedarva`/`monedasaldo` por XML y se arma fuera de Softur.Serenity.
+- **Regla:** dar como válido lo que vio el usuario en pantalla. Antes de responder sobre estos dos campos, confirmar con una prueba.
