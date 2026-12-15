@@ -187,7 +187,7 @@ Esta síntesis contiene sólo conocimiento transversal y vigente; el detalle est
 
 | Tema | Memoria |
 |---|---|
-| Informe de Reservas en $: Moneda Listado = Pesos, Moneda Filtro vacía (iLRESERVA_ListItraffic) | [chats/2026-12-15-informe-reservas-totales-en-pesos.md](chats/2026-12-15-informe-reservas-totales-en-pesos.md) |
+| Informe de Reservas en $: según el usuario va Pesos en Moneda Filtro (el código dice Moneda Listado; posible etiqueta invertida o informe externo) | [chats/2026-12-15-informe-reservas-totales-en-pesos.md](chats/2026-12-15-informe-reservas-totales-en-pesos.md) |
 | Propuesta comercial WS iTRAFFIC para Bariloche Experience (sólo consulta de reservas); se quita el link al esquema de llamadas | [chats/2026-12-15-propuesta-ws-itraffic-bariloche-experience.md](chats/2026-12-15-propuesta-ws-itraffic-bariloche-experience.md) |
 | Propuesta comercial WS iTRAFFIC de TSA pasada a la marca Softur (texto literal; el original dice "Prestigio" y "WebSevice") | [chats/2026-12-15-propuesta-ws-itraffic-tsa-marca-softur.md](chats/2026-12-15-propuesta-ws-itraffic-tsa-marca-softur.md) |
 | WS Bridge Zona Patagonia: respuesta al cliente — hotel en getItemBooking Info1/Info2, vendedor en VendorInfo/Cod_vdor, horarios en Horain/Horaout | [chats/2026-12-15-ws-bridge-zona-patagonia-pax-hotel-vendedor-parte-4.md](chats/2026-12-15-ws-bridge-zona-patagonia-pax-hotel-vendedor-parte-4.md) |
