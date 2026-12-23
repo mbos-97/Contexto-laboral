@@ -1,6 +1,6 @@
 # Memoria del proyecto — Contexto-Laboral
 
-**Última consolidación:** 2026-12-22
+**Última consolidación:** 2026-12-23
 
 ## 1. Cómo leer esta memoria
 
@@ -145,6 +145,8 @@ Esta síntesis contiene sólo conocimiento transversal y vigente; el detalle est
 
 - Salidas grupales (`M_Estudiantil`, clase `STUD`): la autoinscripción entra en `Contrato_PreAsigna` y `ReservaTask_CreateFromContrato_Preasigna` crea la reserva a nombre del pasajero (`Itraffic_ConvertContratoInRva`) y manda el mail de autogestión (config `MAILGESTIONCONTRATO`). El formulario web y la autogestión (`SelfAccount`) son apps aparte. En el material comercial se dice "salida", no "contrato". Presentación vigente: 8 páginas con marca Softur , capturas reales e hipervínculos desde el diagrama ([parte 4](chats/2026-12-22-presentacion-circuito-salidas-grupales-itraffic-parte-4.md)); toda presentación va con la marca Softur aunque el modelo sea otro. Ver [chats/2026-12-22-presentacion-circuito-salidas-grupales-itraffic.md](chats/2026-12-22-presentacion-circuito-salidas-grupales-itraffic.md). `[código]` `[decisión]`
 
+- Live Connect (IFEMA, FITUR): la agenda está en `liveconnect-events.ifema.es`; relleno sólido = Aceptada, tachado = Rechazada, campana = Pendiente. Para leerla desde Chrome, la pestaña tiene que estar en el grupo de Claude. Ver [chats/2026-12-23-agencias-contactadas-fitur-2027-live-connect.md](chats/2026-12-23-agencias-contactadas-fitur-2027-live-connect.md). `[datos]`
+
 ## 4. Pendientes
 
 - [ ] Presentación de salidas grupales (v4, 8 páginas con hipervínculos): que la usuaria la valide, en especial los rótulos cambiados en las capturas de la salida y la reserva. Ver [chats/2026-12-22-presentacion-circuito-salidas-grupales-itraffic-parte-4.md](chats/2026-12-22-presentacion-circuito-salidas-grupales-itraffic-parte-4.md).
@@ -205,6 +207,7 @@ Esta síntesis contiene sólo conocimiento transversal y vigente; el detalle est
 | Presentación de salidas grupales parte 3: capturas reales y reportes como listados estáticos | [chats/2026-12-22-presentacion-circuito-salidas-grupales-itraffic-parte-3.md](chats/2026-12-22-presentacion-circuito-salidas-grupales-itraffic-parte-3.md) |
 | Presentación de salidas grupales parte 2: 8 páginas, marca Softur, con pasarela de pago y recibo automático | [chats/2026-12-22-presentacion-circuito-salidas-grupales-itraffic-parte-2.md](chats/2026-12-22-presentacion-circuito-salidas-grupales-itraffic-parte-2.md) |
 | Presentación en PDF del circuito de salidas grupales (15 páginas, estilo PPT Softur) para demo | [chats/2026-12-22-presentacion-circuito-salidas-grupales-itraffic.md](chats/2026-12-22-presentacion-circuito-salidas-grupales-itraffic.md) |
+| Excel de agencias contactadas para FITUR 2027 desde la agenda de Live Connect (21 al 23 de enero) | [chats/2026-12-23-agencias-contactadas-fitur-2027-live-connect.md](chats/2026-12-23-agencias-contactadas-fitur-2027-live-connect.md) |
 | Propuesta Tolkeyen contacto personalizado: forma de pago 60/40 y plazo 30 días desde el anticipo (4 páginas) | [chats/2026-12-21-propuesta-contacto-personalizado-tarifario-web-tolkeyen-parte-2.md](chats/2026-12-21-propuesta-contacto-personalizado-tarifario-web-tolkeyen-parte-2.md) |
 | Propuesta Tolkeyen: contacto personalizado en el Tarifario Web (2 ejecutivos asignados en Contacto Clientes; USD 300 + IVA) | [chats/2026-12-21-propuesta-contacto-personalizado-tarifario-web-tolkeyen.md](chats/2026-12-21-propuesta-contacto-personalizado-tarifario-web-tolkeyen.md) |
 | WS Bridge Zona Patagonia: respuesta final al cliente (mail/tel en Attributes = datos adicionales del pax) | [chats/2026-12-17-ws-bridge-zona-patagonia-respuesta-final-cliente.md](chats/2026-12-17-ws-bridge-zona-patagonia-respuesta-final-cliente.md) |
