@@ -203,6 +203,7 @@ Esta síntesis contiene sólo conocimiento transversal y vigente; el detalle est
 
 | Tema | Memoria |
 |---|---|
+| Tolkeyen PriceList: maqueta del home con "MENÚ" en mayúsculas (vigente; requiere desarrollo) | [chats/2026-12-23-tolkeyen-pricelist-home-menu-parte-2.md](chats/2026-12-23-tolkeyen-pricelist-home-menu-parte-2.md) |
 | Tolkeyen PriceList: maqueta del home con "Menú" en blanco junto a las tres líneas (requiere desarrollo) | [chats/2026-12-23-tolkeyen-pricelist-home-menu.md](chats/2026-12-23-tolkeyen-pricelist-home-menu.md) |
 | Logo de Quarum Experience en PNG con fondo transparente (282×82, baja resolución, en Entregables) | [chats/2026-12-23-logo-quarum-png-transparente.md](chats/2026-12-23-logo-quarum-png-transparente.md) |
 | Logo de Tolkeyen en PNG con fondo transparente (1920×695, en Entregables) | [chats/2026-12-23-logo-tolkeyen-png-transparente.md](chats/2026-12-23-logo-tolkeyen-png-transparente.md) |
