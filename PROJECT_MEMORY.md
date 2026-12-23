@@ -203,6 +203,7 @@ Esta síntesis contiene sólo conocimiento transversal y vigente; el detalle est
 
 | Tema | Memoria |
 |---|---|
+| Ícono de bus redibujado en PNG 1024×1024 con fondo transparente (color original `#496896`) | [chats/2026-12-23-icono-bus-png-transparente.md](chats/2026-12-23-icono-bus-png-transparente.md) |
 | Ícono de senderismo propio en azul Tolkeyen `#1A4D86` (PNG 1024×1024 transparente; la referencia era de Shutterstock) | [chats/2026-12-23-icono-senderismo-azul-tolkeyen.md](chats/2026-12-23-icono-senderismo-azul-tolkeyen.md) |
 | Tolkeyen PriceList: maqueta del menú lateral con fondo blanco y opciones en azul `#1A4D86` (vigente; requiere desarrollo) | [chats/2026-12-23-tolkeyen-pricelist-home-menu-parte-4.md](chats/2026-12-23-tolkeyen-pricelist-home-menu-parte-4.md) |
 | Tolkeyen PriceList: maqueta con el menú abierto y "CERRAR MENÚ" junto a las tres rayas (vigente; requiere desarrollo) | [chats/2026-12-23-tolkeyen-pricelist-home-menu-parte-3.md](chats/2026-12-23-tolkeyen-pricelist-home-menu-parte-3.md) |
