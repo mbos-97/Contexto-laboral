@@ -147,6 +147,8 @@ Esta síntesis contiene sólo conocimiento transversal y vigente; el detalle est
 
 - Live Connect (IFEMA, FITUR): la agenda está en `liveconnect-events.ifema.es`; relleno sólido = Aceptada, tachado = Rechazada, campana = Pendiente. Para leerla desde Chrome, la pestaña tiene que estar en el grupo de Claude. Ver [chats/2026-12-23-agencias-contactadas-fitur-2027-live-connect.md](chats/2026-12-23-agencias-contactadas-fitur-2027-live-connect.md). `[datos]`
 
+- Tolkeyen, íconos: siempre en azul Tolkeyen `#1A4D86` (medido en el logo), PNG con fondo transparente. Ver [chats/2026-12-23-icono-bus-png-transparente-parte-2.md](chats/2026-12-23-icono-bus-png-transparente-parte-2.md). `[decisión]`
+
 ## 4. Pendientes
 
 - [ ] Presentación de salidas grupales (v4, 8 páginas con hipervínculos): que la usuaria la valide, en especial los rótulos cambiados en las capturas de la salida y la reserva. Ver [chats/2026-12-22-presentacion-circuito-salidas-grupales-itraffic-parte-4.md](chats/2026-12-22-presentacion-circuito-salidas-grupales-itraffic-parte-4.md).
@@ -203,6 +205,7 @@ Esta síntesis contiene sólo conocimiento transversal y vigente; el detalle est
 
 | Tema | Memoria |
 |---|---|
+| Ícono de bus en azul Tolkeyen `#1A4D86` (vigente; reemplaza al de color original) | [chats/2026-12-23-icono-bus-png-transparente-parte-2.md](chats/2026-12-23-icono-bus-png-transparente-parte-2.md) |
 | Ícono de bus redibujado en PNG 1024×1024 con fondo transparente (color original `#496896`) | [chats/2026-12-23-icono-bus-png-transparente.md](chats/2026-12-23-icono-bus-png-transparente.md) |
 | Ícono de senderismo propio en azul Tolkeyen `#1A4D86` (PNG 1024×1024 transparente; la referencia era de Shutterstock) | [chats/2026-12-23-icono-senderismo-azul-tolkeyen.md](chats/2026-12-23-icono-senderismo-azul-tolkeyen.md) |
 | Tolkeyen PriceList: maqueta del menú lateral con fondo blanco y opciones en azul `#1A4D86` (vigente; requiere desarrollo) | [chats/2026-12-23-tolkeyen-pricelist-home-menu-parte-4.md](chats/2026-12-23-tolkeyen-pricelist-home-menu-parte-4.md) |
