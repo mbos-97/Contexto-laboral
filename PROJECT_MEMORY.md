@@ -205,6 +205,7 @@ Esta síntesis contiene sólo conocimiento transversal y vigente; el detalle est
 
 | Tema | Memoria |
 |---|---|
+| Tolkeyen PriceList: maqueta del home sin el título "Inicio" y con la barra celeste "Destinos" más arriba (vigente; requiere desarrollo) | [chats/2026-12-23-tolkeyen-pricelist-home-barra-destinos.md](chats/2026-12-23-tolkeyen-pricelist-home-barra-destinos.md) |
 | Ícono de bus en azul Tolkeyen `#1A4D86` (vigente; reemplaza al de color original) | [chats/2026-12-23-icono-bus-png-transparente-parte-2.md](chats/2026-12-23-icono-bus-png-transparente-parte-2.md) |
 | Ícono de bus redibujado en PNG 1024×1024 con fondo transparente (color original `#496896`) | [chats/2026-12-23-icono-bus-png-transparente.md](chats/2026-12-23-icono-bus-png-transparente.md) |
 | Ícono de senderismo propio en azul Tolkeyen `#1A4D86` (PNG 1024×1024 transparente; la referencia era de Shutterstock) | [chats/2026-12-23-icono-senderismo-azul-tolkeyen.md](chats/2026-12-23-icono-senderismo-azul-tolkeyen.md) |
