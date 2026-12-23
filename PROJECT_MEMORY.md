@@ -203,6 +203,7 @@ Esta síntesis contiene sólo conocimiento transversal y vigente; el detalle est
 
 | Tema | Memoria |
 |---|---|
+| Logo de Quarum Experience en PNG con fondo transparente (282×82, baja resolución, en Entregables) | [chats/2026-12-23-logo-quarum-png-transparente.md](chats/2026-12-23-logo-quarum-png-transparente.md) |
 | Logo de Tolkeyen en PNG con fondo transparente (1920×695, en Entregables) | [chats/2026-12-23-logo-tolkeyen-png-transparente.md](chats/2026-12-23-logo-tolkeyen-png-transparente.md) |
 | Presentación de salidas grupales parte 4: circuito navegable con hipervínculos, reportes y gestión sólo con nombres (vigente) | [chats/2026-12-22-presentacion-circuito-salidas-grupales-itraffic-parte-4.md](chats/2026-12-22-presentacion-circuito-salidas-grupales-itraffic-parte-4.md) |
 | Presentación de salidas grupales parte 3: capturas reales y reportes como listados estáticos | [chats/2026-12-22-presentacion-circuito-salidas-grupales-itraffic-parte-3.md](chats/2026-12-22-presentacion-circuito-salidas-grupales-itraffic-parte-3.md) |
