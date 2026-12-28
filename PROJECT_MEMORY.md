@@ -151,8 +151,11 @@ Esta síntesis contiene sólo conocimiento transversal y vigente; el detalle est
 
 - Tolkeyen, íconos: siempre en azul Tolkeyen `#1A4D86` (medido en el logo), PNG con fondo transparente. Ver [chats/2026-12-23-icono-bus-png-transparente-parte-2.md](chats/2026-12-23-icono-bus-png-transparente-parte-2.md). `[decisión]`
 
+- Tarifas de servicios (`cost_ser`): **Proyectar Tarifa** (`PROYECTARBUTTON`), **Cortar Fecha** (`CORTARFECHABUTTON`; con `LCORTAXFECHAVIGENCIA` corta vigencia en vez de venta) y pestaña Tarifas Proyectadas (`TARIFASPROYECTADAS`, `PRIORIDADPROYECTADA`, parámetro `TPRI` = `TP`). Los botones afectan todas las tarifas de la página visible. Ver [chats/2026-12-28-instructivos-proyectar-y-cortar-tarifas-servicios.md](chats/2026-12-28-instructivos-proyectar-y-cortar-tarifas-servicios.md). `[código]`
+
 ## 4. Pendientes
 
+- [ ] TSA: probar la lupa Búsqueda de Tarifas de Servicio del ítem de reserva con `PROYECTARBUTTON` activa (por código, proyecta sin fechas y daría error) y la pestaña Tarifas Proyectadas con más de un rango de pax. Ver [chats/2026-12-28-instructivos-proyectar-y-cortar-tarifas-servicios.md](chats/2026-12-28-instructivos-proyectar-y-cortar-tarifas-servicios.md). `[hipótesis]`
 - [ ] Presentación de salidas grupales (v4, 8 páginas con hipervínculos): que la usuaria la valide, en especial los rótulos cambiados en las capturas de la salida y la reserva. Ver [chats/2026-12-22-presentacion-circuito-salidas-grupales-itraffic-parte-4.md](chats/2026-12-22-presentacion-circuito-salidas-grupales-itraffic-parte-4.md).
 - [ ] Tolkeyen: revisar y enviar la propuesta "Contacto personalizado Tarifario Web" (USD 300 + IVA, 60% anticipo / 40% pase a producción, 30 días desde el anticipo; válida hasta 21/01/27). Ver [chats/2026-12-21-propuesta-contacto-personalizado-tarifario-web-tolkeyen-parte-2.md](chats/2026-12-21-propuesta-contacto-personalizado-tarifario-web-tolkeyen-parte-2.md).
 - [ ] Buenos Aires Educando, propuesta de migración TRAFFIC a iTRAFFIC (modelo para otras migraciones): confirmar quién provee el hosting y si el soporte de USD 300 lo incluye (forma de pago: a convenir). Ver [chats/2026-12-21-propuesta-migracion-traffic-itraffic-buenos-aires-educando-parte-8.md](chats/2026-12-21-propuesta-migracion-traffic-itraffic-buenos-aires-educando-parte-8.md).
@@ -207,6 +210,7 @@ Esta síntesis contiene sólo conocimiento transversal y vigente; el detalle est
 
 | Tema | Memoria |
 |---|---|
+| Instructivos de uso e interno (marca Softur): proyectar y cortar tarifas de servicios; configs y parámetros | [chats/2026-12-28-instructivos-proyectar-y-cortar-tarifas-servicios.md](chats/2026-12-28-instructivos-proyectar-y-cortar-tarifas-servicios.md) |
 | Tolkeyen PriceList, imágenes de destinos borrosas: hoy 2000×220 a tamaño real; para nitidez total, `background-size: cover` (desarrollo) y 4000×440 | [chats/2026-12-23-tolkeyen-pricelist-nitidez-imagenes-destinos.md](chats/2026-12-23-tolkeyen-pricelist-nitidez-imagenes-destinos.md) |
 | Tolkeyen PriceList: maqueta del home sin el título "Inicio" y con la barra celeste "Destinos" más arriba (vigente; requiere desarrollo) | [chats/2026-12-23-tolkeyen-pricelist-home-barra-destinos.md](chats/2026-12-23-tolkeyen-pricelist-home-barra-destinos.md) |
 | Ícono de bus en azul Tolkeyen `#1A4D86` (vigente; reemplaza al de color original) | [chats/2026-12-23-icono-bus-png-transparente-parte-2.md](chats/2026-12-23-icono-bus-png-transparente-parte-2.md) |
