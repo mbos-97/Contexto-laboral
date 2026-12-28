@@ -211,6 +211,7 @@ Esta síntesis contiene sólo conocimiento transversal y vigente; el detalle est
 | Tema | Memoria |
 |---|---|
 | Instructivos de uso e interno (marca Softur): proyectar y cortar tarifas de servicios; configs y parámetros | [chats/2026-12-28-instructivos-proyectar-y-cortar-tarifas-servicios.md](chats/2026-12-28-instructivos-proyectar-y-cortar-tarifas-servicios.md) |
+| Instructivos de tarifas de servicios, parte 2: se aclara que Cortar Fecha está en Servicio: Costos y Precios (vigente) | [chats/2026-12-28-instructivos-proyectar-y-cortar-tarifas-servicios-parte-2.md](chats/2026-12-28-instructivos-proyectar-y-cortar-tarifas-servicios-parte-2.md) |
 | Tolkeyen PriceList, imágenes de destinos borrosas: hoy 2000×220 a tamaño real; para nitidez total, `background-size: cover` (desarrollo) y 4000×440 | [chats/2026-12-23-tolkeyen-pricelist-nitidez-imagenes-destinos.md](chats/2026-12-23-tolkeyen-pricelist-nitidez-imagenes-destinos.md) |
 | Tolkeyen PriceList: maqueta del home sin el título "Inicio" y con la barra celeste "Destinos" más arriba (vigente; requiere desarrollo) | [chats/2026-12-23-tolkeyen-pricelist-home-barra-destinos.md](chats/2026-12-23-tolkeyen-pricelist-home-barra-destinos.md) |
 | Ícono de bus en azul Tolkeyen `#1A4D86` (vigente; reemplaza al de color original) | [chats/2026-12-23-icono-bus-png-transparente-parte-2.md](chats/2026-12-23-icono-bus-png-transparente-parte-2.md) |
