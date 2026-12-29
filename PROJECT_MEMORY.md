@@ -210,6 +210,7 @@ Esta síntesis contiene sólo conocimiento transversal y vigente; el detalle est
 
 | Tema | Memoria |
 |---|---|
+| Tolkeyen PriceList: verificado `cover` y centrado en `.destination-card` (tarjeta de 160 px; imágenes aún 2000×220; vigente) | [chats/2026-12-29-tolkeyen-pricelist-verificacion-cover-destinos.md](chats/2026-12-29-tolkeyen-pricelist-verificacion-cover-destinos.md) |
 | Instructivos de uso e interno (marca Softur): proyectar y cortar tarifas de servicios; configs y parámetros | [chats/2026-12-28-instructivos-proyectar-y-cortar-tarifas-servicios.md](chats/2026-12-28-instructivos-proyectar-y-cortar-tarifas-servicios.md) |
 | Instructivos de tarifas de servicios, parte 2: se aclara que Cortar Fecha está en Servicio: Costos y Precios (vigente) | [chats/2026-12-28-instructivos-proyectar-y-cortar-tarifas-servicios-parte-2.md](chats/2026-12-28-instructivos-proyectar-y-cortar-tarifas-servicios-parte-2.md) |
 | Tolkeyen PriceList, imágenes de destinos borrosas: hoy 2000×220 a tamaño real; para nitidez total, `background-size: cover` (desarrollo) y 4000×440 | [chats/2026-12-23-tolkeyen-pricelist-nitidez-imagenes-destinos.md](chats/2026-12-23-tolkeyen-pricelist-nitidez-imagenes-destinos.md) |
