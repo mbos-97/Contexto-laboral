@@ -210,6 +210,7 @@ Esta síntesis contiene sólo conocimiento transversal y vigente; el detalle est
 
 | Tema | Memoria |
 |---|---|
+| Tolkeyen PriceList: maqueta del pie en celular con dos líneas centradas (PNG en Entregables; vigente; requiere desarrollo) | [chats/2026-12-29-tolkeyen-pricelist-footer-movil-parte-2.md](chats/2026-12-29-tolkeyen-pricelist-footer-movil-parte-2.md) |
 | Tolkeyen PriceList, pie en celular: dos líneas centradas a 11 px; en una sola línea sólo entra con texto abreviado (requiere desarrollo) | [chats/2026-12-29-tolkeyen-pricelist-footer-movil.md](chats/2026-12-29-tolkeyen-pricelist-footer-movil.md) |
 | Tolkeyen PriceList, Capacitaciones en celular: título 20/26, párrafos 15/23, margen 16 px, igual criterio que Novedades (requiere desarrollo) | [chats/2026-12-29-tolkeyen-pricelist-capacitaciones-movil-tamanos.md](chats/2026-12-29-tolkeyen-pricelist-capacitaciones-movil-tamanos.md) |
 | Tolkeyen PriceList, Novedades en celular: logo 150 px, título 20/26, "NOVEDADES" 13 (requiere desarrollo); destinos 4000×440 hasta 500 KB | [chats/2026-12-29-tolkeyen-pricelist-novedades-movil-tamanos.md](chats/2026-12-29-tolkeyen-pricelist-novedades-movil-tamanos.md) |
